@@ -1,0 +1,145 @@
+body{
+    /* Add a gradient background */
+    background: linear-gradient(135deg, #e0e7ff 0%, #b8c6db 100%);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: rgb(0, 0, 57);
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid navy;
+    border-radius: 10px;
+    /* Card-like container for content */
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255,255,255,0.18);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+
+}
+h1{
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+h2{
+    font-size: 2em;
+    margin-bottom: 8px;
+    /* Headings with accent underline */
+    position: relative;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+h2::after, h3::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, navy, darkred);
+    margin: 6px auto 0 auto;
+    border-radius: 2px;
+}
+h3{
+    font-size: 1.5em;
+    margin-bottom: 6px;
+    /* Headings with accent underline */
+    position: relative;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+ul{
+    list-style-type: square;
+    padding-left: 20px;
+    text-align: left;
+    display: inline-block;
+    /* List styling */
+    background: rgba(255,255,255,0.7);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 16px 32px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s;
+}
+ul:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+li{
+    margin-bottom: 5px;
+    /* List items with icons */
+    margin-bottom: 10px;
+    font-size: 1.15em;
+    padding-left: 8px;
+    position: relative;
+}
+li::before {
+    content: "✔";
+    color: navy;
+    font-size: 1em;
+    position: absolute;
+    left: -18px;
+    top: 2px;
+}
+
+p{
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+a{
+    /* Accent link styles */
+    color: #0055aa;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #d7263d;
+    text-decoration: underline;
+}
+button{
+    /* Button enhancements */
+    background: linear-gradient(90deg, navy 60%, darkred 100%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: background 0.2s, transform 0.1s;
+}
+button:hover {
+    background: linear-gradient(90deg, darkred 60%, navy 100%);
+    transform: scale(1.05);
+}
+button:active{
+    background-color: darkblue;
+}
+button:focus{
+    outline: 2px solid orange;
+}
+input[type="text"]{
+    /* Input enhancements */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 200px;
+    background: rgba(255,255,255,0.85);
+    font-size: 1em;
+    transition: box-shadow 0.2s;
+}
+input[type="text"]:focus{
+    border-color: navy;
+    box-shadow: 0 0 8px rgba(0,0,128,0.25);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+        font-size: 1em;
+    }
+    ul {
+        padding: 10px 12px;
+    }
+}
